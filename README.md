@@ -1,14 +1,12 @@
 # MCP Documentation
 
-## Introducing MCP
-
 **MCP (Model Context Protocol)** is a communication layer that provides Claude with context and tools without requiring developers to write tedious code.
 
 ### Core Architecture
 - MCP client connects to MCP server.
 - MCP server contains tools, resources, and prompts as internal components.
 
-### Problem Solved
+### Problem
 Traditional approaches require developers to manually author tool schemas and functions for each service integration (e.g., GitHub API tools), creating a maintenance burden for complex services with many features.
 
 ### MCP Solution
